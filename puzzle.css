@@ -3,7 +3,7 @@ img {
     height: 500px;
 }
 body {
-    margin-top: 200px;
+    margin-top: 5%;
     display: flex;
     justify-content: center;
     align-items: center;
